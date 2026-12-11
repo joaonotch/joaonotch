@@ -3,7 +3,7 @@
 <p align="center">
   <i>Backend developer, passionate about coding, technology, and open-source projects.</i><br/>
   <br/>
-   ⭑  <code>Software Engineer</code> ⭑ <br/>
+   ⭑  <code>Future Software Engineer</code> ⭑ <br/>
    ⭑  <code>Mobile (Android/iOS)</code> ⭑ <br/>
    ⭑  <code>Bots Developer</code> ⭑ 
 </p>
